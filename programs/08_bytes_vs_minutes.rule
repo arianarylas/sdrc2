@@ -1,0 +1,7 @@
+# 08_bytes_vs_minutes.rule
+# Tests:    unit mismatch (Bytes field compared to a Duration)
+# Expected: INVALID, E_UNIT_MISMATCH, caught by the semantic analyzer (parses fine)
+RULE bytes_vs_minutes {
+  WHEN netflow.bytes > 5 [min]
+  DO   alert(severity = low)
+}

@@ -1,0 +1,10 @@
+# 03_large_upload.rule
+# Tests:    Bytes unit [MB], window in hours, single action
+# Expected: VALID
+# Targets: Exfiltration
+RULE large_upload {
+  WHEN netflow.bytes > 500 [MB]
+       WITHIN 1 [h]
+       FROM SAME src_ip
+  DO   alert(severity = high)
+}

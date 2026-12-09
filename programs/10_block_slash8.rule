@@ -1,0 +1,7 @@
+# 10_block_slash8.rule
+# Tests:    limits (block range wider than /24, duration over 24 h)
+# Expected: INVALID, E_LIMIT, caught by the semantic analyzer (parses fine)
+RULE block_slash8 {
+  WHEN netflow.distinct_ports > 100 [count] WITHIN 1 [min]
+  DO   block(target = 10.0.0.0/8, duration = 48 [h])
+}

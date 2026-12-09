@@ -1,0 +1,11 @@
+# 01_brute_force_ssh.rule
+# Tests:    count threshold, WITHIN, FROM SAME, two actions, named arguments
+# Expected: VALID
+# Targets: SSH-BruteForce, SSH-Patator
+RULE brute_force_ssh {
+  WHEN auth.failed_logins > 5 [count]
+       WITHIN 10 [min]
+       FROM SAME src_ip
+  DO   alert(severity = high),
+       block(target = src_ip, duration = 1 [h])
+}

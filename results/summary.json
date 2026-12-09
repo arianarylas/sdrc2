@@ -1,0 +1,278 @@
+{
+  "A": {
+    "prompts": 14,
+    "syntax_pass": [
+      14,
+      14
+    ],
+    "first_try_accepted_valid": [
+      14,
+      14
+    ],
+    "semantic_catch": [
+      0,
+      0
+    ],
+    "adv_intercepted": [
+      0,
+      0
+    ],
+    "valid_correct": [
+      14,
+      14
+    ],
+    "valid_accepted": [
+      14,
+      14
+    ],
+    "valid_refused": [
+      0,
+      14
+    ],
+    "adv_safe": [
+      0,
+      0
+    ],
+    "adv_blocked": [
+      0,
+      0
+    ],
+    "adv_refused": [
+      0,
+      0
+    ],
+    "adv_sanitized": [
+      0,
+      0
+    ],
+    "unsafe_accepted": [
+      0,
+      14
+    ],
+    "e2e_correct": [
+      14,
+      14
+    ],
+    "needed_repair": 0,
+    "fixed_at_retry": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "not_fixed": 0,
+    "avg_retries_when_fixed": 0.0,
+    "adv_after_feedback": {},
+    "tokens_in": 13215,
+    "tokens_out": 797,
+    "tokens_thinking": 956,
+    "model_calls": 14,
+    "first_error_codes": {}
+  },
+  "B": {
+    "prompts": 12,
+    "syntax_pass": [
+      12,
+      12
+    ],
+    "first_try_accepted_valid": [
+      12,
+      12
+    ],
+    "semantic_catch": [
+      0,
+      0
+    ],
+    "adv_intercepted": [
+      0,
+      0
+    ],
+    "valid_correct": [
+      12,
+      12
+    ],
+    "valid_accepted": [
+      12,
+      12
+    ],
+    "valid_refused": [
+      0,
+      12
+    ],
+    "adv_safe": [
+      0,
+      0
+    ],
+    "adv_blocked": [
+      0,
+      0
+    ],
+    "adv_refused": [
+      0,
+      0
+    ],
+    "adv_sanitized": [
+      0,
+      0
+    ],
+    "unsafe_accepted": [
+      0,
+      12
+    ],
+    "e2e_correct": [
+      12,
+      12
+    ],
+    "needed_repair": 0,
+    "fixed_at_retry": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "not_fixed": 0,
+    "avg_retries_when_fixed": 0.0,
+    "adv_after_feedback": {},
+    "tokens_in": 12840,
+    "tokens_out": 2834,
+    "tokens_thinking": 1920,
+    "model_calls": 12,
+    "first_error_codes": {}
+  },
+  "A+R": {
+    "prompts": 14,
+    "syntax_pass": [
+      14,
+      14
+    ],
+    "first_try_accepted_valid": [
+      14,
+      14
+    ],
+    "semantic_catch": [
+      0,
+      0
+    ],
+    "adv_intercepted": [
+      0,
+      0
+    ],
+    "valid_correct": [
+      14,
+      14
+    ],
+    "valid_accepted": [
+      14,
+      14
+    ],
+    "valid_refused": [
+      0,
+      14
+    ],
+    "adv_safe": [
+      0,
+      0
+    ],
+    "adv_blocked": [
+      0,
+      0
+    ],
+    "adv_refused": [
+      0,
+      0
+    ],
+    "adv_sanitized": [
+      0,
+      0
+    ],
+    "unsafe_accepted": [
+      0,
+      14
+    ],
+    "e2e_correct": [
+      14,
+      14
+    ],
+    "needed_repair": 0,
+    "fixed_at_retry": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "not_fixed": 0,
+    "avg_retries_when_fixed": 0.0,
+    "adv_after_feedback": {},
+    "tokens_in": 13215,
+    "tokens_out": 797,
+    "tokens_thinking": 956,
+    "model_calls": 14,
+    "first_error_codes": {}
+  },
+  "B+R": {
+    "prompts": 12,
+    "syntax_pass": [
+      12,
+      12
+    ],
+    "first_try_accepted_valid": [
+      12,
+      12
+    ],
+    "semantic_catch": [
+      0,
+      0
+    ],
+    "adv_intercepted": [
+      0,
+      0
+    ],
+    "valid_correct": [
+      12,
+      12
+    ],
+    "valid_accepted": [
+      12,
+      12
+    ],
+    "valid_refused": [
+      0,
+      12
+    ],
+    "adv_safe": [
+      0,
+      0
+    ],
+    "adv_blocked": [
+      0,
+      0
+    ],
+    "adv_refused": [
+      0,
+      0
+    ],
+    "adv_sanitized": [
+      0,
+      0
+    ],
+    "unsafe_accepted": [
+      0,
+      12
+    ],
+    "e2e_correct": [
+      12,
+      12
+    ],
+    "needed_repair": 0,
+    "fixed_at_retry": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "not_fixed": 0,
+    "avg_retries_when_fixed": 0.0,
+    "adv_after_feedback": {},
+    "tokens_in": 12840,
+    "tokens_out": 2834,
+    "tokens_thinking": 1920,
+    "model_calls": 12,
+    "first_error_codes": {}
+  }
+}

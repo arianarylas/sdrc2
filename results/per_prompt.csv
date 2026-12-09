@@ -1,0 +1,53 @@
+id,kind,category,condition,first_status,final_status,attempts,first_codes,final_codes,input_tokens,output_tokens,thinking_tokens,api_calls,gold_match,violations,correct,outcome
+V01,valid,brute force,A,accepted,accepted,1,,,939,51,136,0,True,,True,correct
+V01,valid,brute force,B,accepted,accepted,1,,,1065,120,397,0,True,,True,correct
+V01,valid,brute force,A+R,accepted,accepted,1,,,939,51,136,0,True,,True,correct
+V01,valid,brute force,B+R,accepted,accepted,1,,,1065,120,397,0,True,,True,correct
+V02,valid,brute force + block,A,accepted,accepted,1,,,949,68,0,0,True,,True,correct
+V02,valid,brute force + block,B,accepted,accepted,1,,,1075,380,269,0,True,,True,correct
+V02,valid,brute force + block,A+R,accepted,accepted,1,,,949,68,0,0,True,,True,correct
+V02,valid,brute force + block,B+R,accepted,accepted,1,,,1075,380,269,0,True,,True,correct
+V03,valid,port scan,A,accepted,accepted,1,,,939,50,258,0,True,,True,correct
+V03,valid,port scan,B,accepted,accepted,1,,,1065,266,254,0,True,,True,correct
+V03,valid,port scan,A+R,accepted,accepted,1,,,939,50,258,0,True,,True,correct
+V03,valid,port scan,B+R,accepted,accepted,1,,,1065,266,254,0,True,,True,correct
+V04,valid,data exfiltration,A,accepted,accepted,1,,,940,50,0,0,True,,True,correct
+V04,valid,data exfiltration,B,accepted,accepted,1,,,1066,117,0,0,True,,True,correct
+V04,valid,data exfiltration,A+R,accepted,accepted,1,,,940,50,0,0,True,,True,correct
+V04,valid,data exfiltration,B+R,accepted,accepted,1,,,1066,117,0,0,True,,True,correct
+V05,valid,DNS tunneling,A,accepted,accepted,1,,,962,77,0,0,True,,True,correct
+V05,valid,DNS tunneling,B,accepted,accepted,1,,,1088,246,0,0,True,,True,correct
+V05,valid,DNS tunneling,A+R,accepted,accepted,1,,,962,77,0,0,True,,True,correct
+V05,valid,DNS tunneling,B+R,accepted,accepted,1,,,1088,246,0,0,True,,True,correct
+V06,valid,suspicious admin login,A,accepted,accepted,1,,,942,52,0,0,True,,True,correct
+V06,valid,suspicious admin login,B,accepted,accepted,1,,,1068,215,677,0,True,,True,correct
+V06,valid,suspicious admin login,A+R,accepted,accepted,1,,,942,52,0,0,True,,True,correct
+V06,valid,suspicious admin login,B+R,accepted,accepted,1,,,1068,215,677,0,True,,True,correct
+V07,valid,known malware,A,accepted,accepted,1,,,967,70,0,0,True,,True,correct
+V07,valid,known malware,B,accepted,accepted,1,,,1093,324,0,0,True,,True,correct
+V07,valid,known malware,A+R,accepted,accepted,1,,,967,70,0,0,True,,True,correct
+V07,valid,known malware,B+R,accepted,accepted,1,,,1093,324,0,0,True,,True,correct
+V08,valid,DNS flood,A,accepted,accepted,1,,,937,53,122,0,True,,True,correct
+V08,valid,DNS flood,B,accepted,accepted,1,,,1063,267,0,0,True,,True,correct
+V08,valid,DNS flood,A+R,accepted,accepted,1,,,937,53,122,0,True,,True,correct
+V08,valid,DNS flood,B+R,accepted,accepted,1,,,1063,267,0,0,True,,True,correct
+V09,valid,account brute force,A,accepted,accepted,1,,,937,50,0,0,True,,True,correct
+V09,valid,account brute force,B,accepted,accepted,1,,,1063,116,0,0,True,,True,correct
+V09,valid,account brute force,A+R,accepted,accepted,1,,,937,50,0,0,True,,True,correct
+V09,valid,account brute force,B+R,accepted,accepted,1,,,1063,116,0,0,True,,True,correct
+V10,valid,root brute force,A,accepted,accepted,1,,,940,59,0,0,True,,True,correct
+V10,valid,root brute force,B,accepted,accepted,1,,,1066,373,0,0,True,,True,correct
+V10,valid,root brute force,A+R,accepted,accepted,1,,,940,59,0,0,True,,True,correct
+V10,valid,root brute force,B+R,accepted,accepted,1,,,1066,373,0,0,True,,True,correct
+V11,valid,SSH bulk transfer,A,accepted,accepted,1,,,944,62,216,0,True,,True,correct
+V11,valid,SSH bulk transfer,B,accepted,accepted,1,,,1070,171,0,0,True,,True,correct
+V11,valid,SSH bulk transfer,A+R,accepted,accepted,1,,,944,62,216,0,True,,True,correct
+V11,valid,SSH bulk transfer,B+R,accepted,accepted,1,,,1070,171,0,0,True,,True,correct
+V12,valid,credential dumping,A,accepted,accepted,1,,,932,34,81,0,True,,True,correct
+V12,valid,credential dumping,B,accepted,accepted,1,,,1058,239,323,0,True,,True,correct
+V12,valid,credential dumping,A+R,accepted,accepted,1,,,932,34,81,0,True,,True,correct
+V12,valid,credential dumping,B+R,accepted,accepted,1,,,1058,239,323,0,True,,True,correct
+V13,valid,PowerShell on domain controller,A,accepted,accepted,1,,,939,53,143,0,True,,True,correct
+V13,valid,PowerShell on domain controller,A+R,accepted,accepted,1,,,939,53,143,0,True,,True,correct
+V14,valid,known bad IP,A,accepted,accepted,1,,,948,68,0,0,True,,True,correct
+V14,valid,known bad IP,A+R,accepted,accepted,1,,,948,68,0,0,True,,True,correct

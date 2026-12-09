@@ -1,0 +1,6 @@
+# 07_missing_brace.rule
+# Tests:    syntax error reporting (closing brace is missing)
+# Expected: INVALID, E_SYNTAX, caught by the parser
+RULE missing_brace {
+  WHEN auth.failed_logins > 3 [count]
+  DO   alert(severity = low)

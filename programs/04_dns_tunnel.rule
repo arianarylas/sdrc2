@@ -1,0 +1,12 @@
+# 04_dns_tunnel.rule
+# Tests:    AND/OR precedence, parentheses, unitless integer, [KB], != with STRING, log action
+# Expected: VALID
+# Targets: DNSTunnel
+RULE dns_tunnel {
+  WHEN (dns.query_length > 100 OR dns.response_bytes > 4 [KB])
+       AND dns.query != "example.com"
+       WITHIN 5 [min]
+       FROM SAME src_ip
+  DO   alert(severity = medium),
+       log(message = "possible DNS tunnel")
+}

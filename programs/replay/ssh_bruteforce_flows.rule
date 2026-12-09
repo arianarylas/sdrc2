@@ -1,0 +1,9 @@
+# Flow-level SSH brute force, for flow datasets such as CIC-IDS2017 (no auth logs there)
+# Expected: VALID
+# Targets: SSH-BruteForce, SSH-Patator
+RULE ssh_bruteforce_flows {
+  WHEN netflow.dst_port == 22 AND netflow.flows > 20 [count]
+       WITHIN 1 [min]
+       FROM SAME src_ip
+  DO   alert(severity = high)
+}

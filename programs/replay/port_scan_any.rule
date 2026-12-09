@@ -1,0 +1,9 @@
+# Port scan from any source to any host (flow datasets; CIC-IDS2017 Friday: PortScan)
+# Expected: VALID
+# Targets: PortScan
+RULE port_scan_any {
+  WHEN netflow.distinct_ports > 50 [count]
+       WITHIN 60 [s]
+       FROM SAME src_ip
+  DO   alert(severity = medium)
+}

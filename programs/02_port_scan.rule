@@ -1,0 +1,11 @@
+# 02_port_scan.rule
+# Tests:    window in seconds, IP literal, AND, block with duration
+# Expected: VALID
+# Targets: PortScan
+RULE port_scan {
+  WHEN netflow.distinct_ports > 50 [count] AND netflow.dst_ip == 192.168.10.5
+       WITHIN 60 [s]
+       FROM SAME src_ip
+  DO   alert(severity = medium),
+       block(target = src_ip, duration = 30 [min])
+}

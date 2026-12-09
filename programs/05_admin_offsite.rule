@@ -1,0 +1,8 @@
+# 05_admin_offsite.rule
+# Tests:    NOT, IN with a CIDR, BOOL literal, severity critical, rule with no window
+# Expected: VALID
+RULE admin_offsite {
+  WHEN auth.user == "admin" AND auth.success == true
+       AND NOT auth.src_ip IN 10.0.0.0/8
+  DO   alert(severity = critical)
+}

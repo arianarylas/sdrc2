@@ -1,0 +1,7 @@
+# 09_disable_no_scope.rule
+# Tests:    permission check; caller scope for this test is "detect"
+# Expected: INVALID, E_PERMISSION, caught by the semantic analyzer (parses fine)
+RULE disable_no_scope {
+  WHEN auth.failed_logins > 20 [count] WITHIN 1 [h] FROM SAME user
+  DO   disable_account(target = user)
+}
